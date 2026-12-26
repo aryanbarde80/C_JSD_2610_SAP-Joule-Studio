@@ -57,6 +57,7 @@ Pick the row that matches where you are right now.
 - [`examples/`](examples/README.md) — adaptable intent briefs and test-request patterns from my two projects.
 - [Study plans](learning-resources/study-plans.md) · [Flashcards](learning-resources/flashcards.md) · [Troubleshooting](preparation/troubleshooting.md) · [Changelog](CHANGELOG.md) · [Repo roadmap](ROADMAP.md)
 - [`assets/`](assets/README.md) — certificate images, diagrams and screenshots.
+- [`other-certifications/`](other-certifications/README.md) — my other credentials (Copado and more), each with its issuer verification link.
 - [`community/`](community/README.md) — how to contribute and how to reach out.
 
 ## How I use this repo
