@@ -8,3 +8,4 @@ How I prepared for C_JSD_2610, and the trackers I used. Nothing here contains ex
 | [study-checklist.md](study-checklist.md) | Tick-off list per topic before you sit the exam |
 | [practice-tracker.md](practice-tracker.md) | Log of hands-on practice and test results |
 | [revision-template.md](revision-template.md) | One-page revision sheet per topic |
+| [my-qa-practice-notes.md](my-qa-practice-notes.md) | My own Q&A practice notes — questions I rehearsed and how I answered them |
