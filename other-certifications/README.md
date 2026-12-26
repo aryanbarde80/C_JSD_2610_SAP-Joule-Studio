@@ -19,9 +19,12 @@ verification link and, once I upload them, the certificate PDF.
 | Certification | Issuer | Verify | Certificate PDF |
 |---|---|---|---|
 | SAP Certified – Joule Studio Developer (C_JSD_2610) | SAP | [Credly](https://www.credly.com/badges/86397794-aa60-40c7-8be7-95c8bcc957f7/linked_in_profile) | [PDF](../assets/certification/SAPCertification20261226-21-wyy88t.pdf) — details on the [certification page](../certification/README.md) |
-| Copado credential | Copado | [Copado validation](https://success.copado.com/s/validate-credentials?language=en_US&StudentId=a3zP7000004BVFt) | _to upload — drop the PDF in `copado/` or `_uploads/`_ |
+| [Copado Certified — Agentia Advanced](agentia-advanced/README.md) | Copado | [Copado validation](https://success.copado.com/s/validate-credentials?language=en_US&StudentId=a3zP7000004BVFt) | [PDF](agentia-advanced/Copado-Certified-Agentia-Advanced-Aryan-Barde.pdf) · ID 083758 · issued 05-10-2026 |
+| [Copado Certified — Copado Data 360](copado-data-360/README.md) | Copado | [Copado validation](https://success.copado.com/s/validate-credentials?language=en_US&StudentId=a3zP7000004BVFt) | [PDF](copado-data-360/Copado-Certified-Data-360-Aryan-Barde.pdf) · ID 084115 · issued 06-10-2026 |
 
 ## Folders
 
-- [`copado/`](copado/) — Copado certificate PDF(s) go here once uploaded.
+- [`agentia-advanced/`](agentia-advanced/README.md) — Copado Certified Agentia Advanced: badge, certificate PDF + preview, skills route, exam format.
+- [`copado-data-360/`](copado-data-360/README.md) — Copado Certified Data 360: badge, certificate PDF + preview, skills route.
+- [`copado/`](copado/) — Copado credential notes and verify link.
 - [`_uploads/`](_uploads/) — raw upload drop zone; files get sorted into issuer folders after upload.
