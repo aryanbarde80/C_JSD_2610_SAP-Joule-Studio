@@ -117,6 +117,10 @@ I worked through this as a change exercise. Adding open sales orders would mean 
 - Check traces for tool calls; a fluent answer can still have used the wrong capability.
 - Guardrails in words should be backed by permissions.
 
+## Testing log
+
+Detailed test cases: [testing-log.md](testing-log.md).
+
 ## Screenshots
 
 _To fill in — my own Joule Studio screenshots (Intent Summary, Guardrails, Testing Overview, Preview/Traces) will go in `../../assets/images/` as I upload them._

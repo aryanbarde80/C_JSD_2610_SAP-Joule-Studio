@@ -20,22 +20,24 @@ Curated links, official SAP sources first. I have split this page into *verified
 | Creating your first agent | SAP Developer Center concept page with tutorials | https://developers.sap.com/concepts/joule-studio-agent-creation/ |
 | SAP Knowledge Graph (Developer Center) | Concept page tying tutorials and docs together | https://developers.sap.com/concepts/sap-knowledge-graph/ |
 | SAP Knowledge Graph product page | SAP's Knowledge Graph overview | https://www.sap.com/products/artificial-intelligence/knowledge-graph.html |
+| Set up Joule Studio (classic edition) | Official classic-edition setup via SAP Build booster | https://help.sap.com/docs/joule-studio-classic/joule-studio-classic-edition/set-up-joule-studio |
+| Integrating a service with Joule Studio | Official MCP tool-integration guide | https://help.sap.com/docs/automation-pilot/automation-pilot/integrating-service-with-joule-studio |
 
-## Topics, and where to actually learn them
+## Topics, in the order I learned them
 
-Work through these in roughly this order. For each topic, start from the official docs index at [`../official-documentation/`](../official-documentation/README.md) and follow the links SAP maintains there — those pages move more often than blog posts admit.
+For each topic, start from the official docs index at [`../official-documentation/`](../official-documentation/README.md) and follow the links SAP maintains there — those pages move more often than blog posts admit. My notes for each topic are linked.
 
-1. **Joule Studio fundamentals** — what Joule Studio is, where it sits in the SAP Business AI Platform, and how it differs from classic Joule skills. Start: *Introducing Joule Studio* course.
-2. **Development environment and setup** — getting Joule Studio enabled in your SAP BTP account. Start: official docs + the *Set Up Joule Studio* page under the classic edition docs, and SAP's booster flow in BTP.
-3. **AI agent architecture** — how agents, instructions, tools and workflows fit together. Start: official *Agents* docs page above.
-4. **Agent instructions and configuration** — writing instructions that give an agent domain rules, tone and boundaries. Start: official docs, then practise in the hands-on exercises.
-5. **Tools and integrations** — letting an agent act, not just answer. Includes MCP-based tool exposure where SAP documents it. Start: official docs on integrating services with Joule Studio.
-6. **SAP Business Technology Platform (BTP)** — subaccounts, entitlements, boosters, destinations. You need enough BTP to set up and test, not a full BTP certification.
-7. **Knowledge Graph integration** — how SAP Knowledge Graph grounds agents in business context (business objects, relationships, data). Start: Developer Center concept page above and the *Joule Studio Developer* course.
-8. **AI-assisted development** — using AI help inside the studio while building, and reviewing what it generates instead of trusting it blindly.
-9. **Enterprise agent use cases** — billing review, financial closing, service and operations scenarios. My two projects in [`../projects/`](../projects/README.md) are my own examples of this.
-10. **Testing and debugging** — running an agent, checking its reasoning/tool calls, and fixing instructions or tools when the output is wrong.
-11. **Deployment and lifecycle** — moving from draft to a usable agent, versioning changes, and extending SAP-delivered agents instead of rebuilding them.
+1. **Joule Studio fundamentals** — what Joule Studio is, where it sits in the SAP Business AI Platform, classic edition vs newer Studio. → [Study note 01](../study-notes/01-what-is-joule-studio.md)
+2. **Development environment and setup** — getting Joule Studio enabled in your SAP BTP account (boosters, entitlements). Start: official setup docs for your edition.
+3. **AI agent architecture** — instructions, tools, context and workflow; conversational vs autonomous. → [Study note 02](../study-notes/02-ai-agent-architecture.md)
+4. **Agent instructions and configuration** — routing rules, restrictions, output formats, PRD review. → [Study note 03](../study-notes/03-agent-instructions.md)
+5. **Tools and integrations** — capabilities, least privilege, MCP for tools, A2A for agent-to-agent. → [Study note 04](../study-notes/04-tools-and-integrations.md)
+6. **SAP Knowledge Graph** — business context and grounding for agents. → [Study note 05](../study-notes/05-knowledge-graph.md)
+7. **Testing and debugging** — Preview, Traces, Logs (Info/Warn/Error), sandbox failures, production drift. → [Study note 06](../study-notes/06-testing-and-debugging.md)
+8. **Extending delivered agents** — extension pattern, clean core, governance of base-plus-extension. → [Study note 07](../study-notes/07-extending-standard-agents.md)
+9. **Governance and observability** — SAP AI Agent Hub, open standards, risk-based autonomy. → [Study note 08](../study-notes/08-agent-governance-and-observability.md)
+10. **Enterprise agent use cases** — billing review and financial closing escalation are my worked examples in [`../projects/`](../projects/README.md).
+11. **Deployment and lifecycle** — moving from draft to a usable agent and versioning changes. Note: my certification practicals were explicitly not deployed; learn deployment from the official docs for your edition, not from my projects.
 
 ## Community-written material
 

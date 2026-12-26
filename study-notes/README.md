@@ -8,15 +8,17 @@ Overview → Key concepts → How it works → Practical examples → Important 
 
 | # | Note | Status |
 |---|---|---|
-| 01 | [What Joule Studio is](01-what-is-joule-studio.md) | Draft — my summary, will expand as I upload my notes |
-| 02 | [AI agent architecture](02-ai-agent-architecture.md) | Draft |
-| 03 | [Agent instructions and configuration](03-agent-instructions.md) | Draft |
-| 04 | [Tools and integrations](04-tools-and-integrations.md) | Draft |
-| 05 | [SAP Knowledge Graph](05-knowledge-graph.md) | Draft |
-| 06 | [Testing and debugging agents](06-testing-and-debugging.md) | Draft |
-| 07 | [Extending SAP-delivered agents](07-extending-standard-agents.md) | Draft |
+| 01 | [What Joule Studio is](01-what-is-joule-studio.md) | Written — starter notes, expanding as I upload my material |
+| 02 | [AI agent architecture](02-ai-agent-architecture.md) | Written |
+| 03 | [Agent instructions and configuration](03-agent-instructions.md) | Written |
+| 04 | [Tools and integrations](04-tools-and-integrations.md) | Written |
+| 05 | [SAP Knowledge Graph](05-knowledge-graph.md) | Written — my tenant screenshots to be added |
+| 06 | [Testing and debugging agents](06-testing-and-debugging.md) | Written |
+| 07 | [Extending SAP-delivered agents](07-extending-standard-agents.md) | Written |
+| 08 | [Agent governance, observability and open standards](08-agent-governance-and-observability.md) | Written |
+| — | [Glossary](glossary.md) | All key terms in one place |
 
-“Draft” means the structure and my starter summary are here, and my fuller personal notes will replace/extend them as I upload them. I would rather show an honest draft than pad a file with invented detail.
+“Written” means the concept explanation and my worked examples are here. My personal screenshots and tenant-specific notes will extend the files as I upload them — marked clearly where they are still pending.
 
 ## Template for a new note
 

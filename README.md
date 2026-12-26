@@ -11,7 +11,7 @@ If you are just starting out, begin with the [learning roadmap](preparation/road
 **Certification:** SAP Certified – Joule Studio Developer (C_JSD_2610) · Passed · 26 Dec 2026 · Valid to 27 Dec 2027
 **Verify it:** [Credly badge](https://www.credly.com/badges/86397794-aa60-40c7-8be7-95c8bcc957f7/linked_in_profile)
 
-![Status](https://img.shields.io/badge/status-passed-brightgreen) ![Exam](https://img.shields.io/badge/exam-C_JSD_2610-blue) ![License](https://img.shields.io/badge/license-not%20set%20yet-lightgrey)
+![Status](https://img.shields.io/badge/status-passed-brightgreen) ![Exam](https://img.shields.io/badge/exam-C_JSD_2610-blue) ![License](https://img.shields.io/badge/license-MIT-blue)
 
 <p align="center"><a href="https://www.credly.com/badges/86397794-aa60-40c7-8be7-95c8bcc957f7/linked_in_profile"><img src="assets/certification/sap-certified-joule-studio-developer.png" alt="SAP Certified – Joule Studio Developer badge — verify on Credly" width="260"></a></p>
 
@@ -46,10 +46,10 @@ Pick the row that matches where you are right now.
 
 - [`certification/`](certification/README.md) — my certificate details, validity and verification link.
 - [`learning-resources/`](learning-resources/README.md) — curated links. Official SAP sources first, clearly marked when something is community-written.
-- [`study-notes/`](study-notes/README.md) — my own notes, topic by topic. Each note follows the same format so it is easy to revise from.
+- [`study-notes/`](study-notes/README.md) — my own notes, topic by topic (plus a [glossary](study-notes/glossary.md)). Each note follows the same format so it is easy to revise from.
 - [`hands-on-exercises/`](hands-on-exercises/README.md) — small practical tasks I worked through while learning.
 - [`projects/`](projects/README.md) — two real projects from my learning: the Customer Billing Review Agent and the Stonebridge Financial Closing Escalation extension. Details are marked as *to fill in* wherever I still need to add my own screenshots or configuration notes.
-- [`preparation/`](preparation/README.md) — roadmap, checklist and trackers I used to prepare.
+- [`preparation/`](preparation/README.md) — roadmap, checklist, trackers, [exam-day checklist](preparation/exam-day-checklist.md) and [FAQ](preparation/faq.md) from my preparation.
 - [`official-documentation/`](official-documentation/README.md) — index of official SAP documentation and SAP Learning pages, with working URLs.
 - [`assets/`](assets/README.md) — certificate images, diagrams and screenshots.
 - [`community/`](community/README.md) — how to contribute and how to reach out.

@@ -8,32 +8,37 @@ SAP Knowledge Graph gives Joule and Joule Studio agents business context: the bu
 
 - Business objects and relationships are the vocabulary the agent reasons with.
 - Grounding reduces made-up answers, but it does not remove the need to test.
+- Context is not the same as raw data access: the value is in structured relationships (which invoice belongs to which customer, under which contract terms), not just in fetching documents.
 - Start from the SAP Developer Center concept page and the Joule Studio Developer course lesson on Knowledge Graph; do not rely on third-party summaries for product behaviour.
 
 ## How it works
 
-Work through this in the official docs and in a live tenant where possible — reading alone did not stick for me. The sequence that helped was: read the official page, try the smallest possible version in Joule Studio, break it on purpose, then write down what happened here.
-
-> My detailed worked examples for this topic are being added as I upload my personal notes and screenshots. Anything I have not personally verified is marked as such below.
+1. Business data in SAP systems is represented as objects with relationships.
+2. SAP Knowledge Graph makes that structure available as context for Joule and Joule Studio agents.
+3. The agent uses the context to interpret a request (which customer, which contract, which invoices) instead of guessing.
+4. The agent's answer is still only as good as its instructions, tools and the underlying data — grounding helps, it does not guarantee.
 
 ## Practical example
 
-_To fill in with my own example/screenshots as I upload them. I am not inventing a scenario and presenting it as real SAP behaviour._
+Think of my billing review in these terms: “compare payment behaviour with agreed terms” only works if the agent can connect a customer → their invoices/payments → their contract terms. That chain of relationships is the context. Without it, the agent can summarise documents but cannot reliably say whether behaviour matches terms.
+
+> My own screenshots showing Knowledge Graph usage in my tenant will be added to `../assets/images/` as I upload them. Until then, treat this note as the concept explanation, not a claim about a specific tenant configuration.
 
 ## Important terminology
 
 | Term | Meaning |
 |---|---|
-| Joule Studio | SAP's environment for building custom AI agents and workflows |
-| Agent | An AI assistant built in Joule Studio that can use instructions, tools and business context to complete tasks |
-| Tool | A data source or action an agent is allowed to call |
+| Knowledge Graph | SAP's representation of business objects and their relationships, used as agent context |
+| Grounding | Basing an agent's reasoning in business context/data instead of generic text |
+| Business context | The objects, relationships and terms that give a request its meaning |
 
 ## Useful references
 
-- [Joule Studio documentation](https://help.sap.com/docs/joule-studio) — start here, then follow the topic page.
-- [Agents — Joule Studio](https://help.sap.com/docs/joule-studio/joule-studio/agents) — official agent concepts.
+- [SAP Knowledge Graph (Developer Center)](https://developers.sap.com/concepts/sap-knowledge-graph/)
+- [SAP Knowledge Graph product page](https://www.sap.com/products/artificial-intelligence/knowledge-graph.html)
+- [Joule Studio Developer course](https://learning.sap.com/courses/joule-studio-developer) — Knowledge Graph lesson.
 
 ## Further learning
 
-- Revisit after the related hands-on exercise in [`../hands-on-exercises/`](../hands-on-exercises/README.md).
-- Open question for myself: _to add as I revise._
+- Next: [Testing and debugging agents](06-testing-and-debugging.md).
+- Exercise: pick one request for your agent and write down every relationship the correct answer depends on. That list is your grounding checklist.

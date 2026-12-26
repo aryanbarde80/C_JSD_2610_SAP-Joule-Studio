@@ -78,6 +78,10 @@ _To fill in from my own Preview runs: which closing items I tested against each 
 - Thresholds belong in the requirements *and* the PRD review. If the €100,000 / four-hour rules are not visible in the generated PRD, the build is not done, whatever the screens say.
 - “Identify all applicable conditions” is easy to say and easy to get wrong. It is worth an explicit test case where two rules fire on the same item.
 
+## Testing log
+
+Detailed test cases: [testing-log.md](testing-log.md).
+
 ## Screenshots
 
 _To fill in as I upload them — my own Joule Studio screens (Agent Catalog, extension intent, PRD, generated solution, Preview)._
