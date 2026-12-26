@@ -36,6 +36,11 @@ The agent has two information capabilities, and the routing rules decide which o
 
 For a complete review the agent produces a structured **Customer Billing Review Summary**: it identifies relevant discrepancies, explains why they need attention, and gives justified recommendations.
 
+
+## Routing flow
+
+Diagram source (Mermaid): [`../../assets/diagrams/billing-agent-flow.mmd`](../../assets/diagrams/billing-agent-flow.mmd).
+
 ## Agent instructions (original intent prompt)
 
 This is the intent prompt I entered to create the agent, as recorded in Solution Progress → Intent Summary → Original Intent Statement:

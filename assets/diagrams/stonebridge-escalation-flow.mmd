@@ -1,0 +1,13 @@
+flowchart TD
+    T[Closing tasks and documents] --> E1{Posting error over EUR 100,000?}
+    E1 -->|Yes| CR[Critical - Immediate Action Required]
+    E1 -->|No| E2{Under 4 hours to deadline and incomplete?}
+    T --> E2
+    E2 -->|Yes| UR[Urgent - Deadline Imminent]
+    E2 -->|No| E3{Overdue and blocking downstream?}
+    T --> E3
+    E3 -->|Yes| FL[Flag - Schedule Risk]
+    CR --> SUM[Consolidated summary: Critical, Urgent, Flag]
+    UR --> SUM
+    FL --> SUM
+    SUM --> OUT[Reference + reason + recommended next steps - read-only]

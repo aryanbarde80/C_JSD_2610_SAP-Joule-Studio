@@ -1,0 +1,11 @@
+flowchart TD
+    U[User request] --> R{Routing rule}
+    R -->|Billing-only| B[Customer Billing Information]
+    R -->|Contract-only| C[Contract Information]
+    R -->|Complete review| B
+    R -->|Complete review| C
+    B --> CMP[Compare payment behaviour vs contract terms]
+    C --> CMP
+    CMP --> S[Customer Billing Review Summary]
+    S --> REC[Justified recommendations]
+    R -->|Out of scope / write attempt| D[Decline clearly - read-only scope]

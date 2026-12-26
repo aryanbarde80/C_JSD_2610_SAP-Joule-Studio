@@ -16,6 +16,9 @@ Overview → Key concepts → How it works → Practical examples → Important 
 | 06 | [Testing and debugging agents](06-testing-and-debugging.md) | Written |
 | 07 | [Extending SAP-delivered agents](07-extending-standard-agents.md) | Written |
 | 08 | [Agent governance, observability and open standards](08-agent-governance-and-observability.md) | Written |
+| 09 | [Agent design patterns](09-agent-design-patterns.md) | Written |
+| 10 | [Prompting Joule Studio effectively](10-prompting-joule-studio.md) | Written |
+| 11 | [BTP setup basics](11-btp-setup-basics.md) | Written |
 | — | [Glossary](glossary.md) | All key terms in one place |
 
 “Written” means the concept explanation and my worked examples are here. My personal screenshots and tenant-specific notes will extend the files as I upload them — marked clearly where they are still pending.

@@ -51,6 +51,8 @@ Pick the row that matches where you are right now.
 - [`projects/`](projects/README.md) — two real projects from my learning: the Customer Billing Review Agent and the Stonebridge Financial Closing Escalation extension. Details are marked as *to fill in* wherever I still need to add my own screenshots or configuration notes.
 - [`preparation/`](preparation/README.md) — roadmap, checklist, trackers, [exam-day checklist](preparation/exam-day-checklist.md) and [FAQ](preparation/faq.md) from my preparation.
 - [`official-documentation/`](official-documentation/README.md) — index of official SAP documentation and SAP Learning pages, with working URLs.
+- [`examples/`](examples/README.md) — adaptable intent briefs and test-request patterns from my two projects.
+- [Study plans](learning-resources/study-plans.md) · [Flashcards](learning-resources/flashcards.md) · [Troubleshooting](preparation/troubleshooting.md) · [Changelog](CHANGELOG.md) · [Repo roadmap](ROADMAP.md)
 - [`assets/`](assets/README.md) — certificate images, diagrams and screenshots.
 - [`community/`](community/README.md) — how to contribute and how to reach out.
 

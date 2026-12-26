@@ -48,6 +48,12 @@ Useful, but treat it as community opinion, not SAP documentation:
 
 If a blog post and the official docs disagree, the official docs win.
 
+## Study plans and flashcards
+
+- [Study plans (7 / 14 / 30 days)](study-plans.md) — pick by calendar, keep the hands-on parts.
+- [Revision flashcards](flashcards.md) — say-it-out-loud cards for every topic in the notes.
+- [Worked examples](../examples/README.md) — intent briefs and test-request patterns you can adapt.
+
 ## Adding a resource
 
 See [CONTRIBUTING.md](../CONTRIBUTING.md). Short rules: official links preferred, working URL required, one-line description of who it helps, and no copied SAP text.

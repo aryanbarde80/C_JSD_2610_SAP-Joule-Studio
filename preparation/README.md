@@ -12,3 +12,4 @@ How I prepared for C_JSD_2610, and the trackers I used. Nothing here contains ex
 | [how-the-exam-works.md](how-the-exam-works.md) | My summary of the assessment format from my attempt |
 | [exam-day-checklist.md](exam-day-checklist.md) | Run-up and on-the-day checklist |
 | [faq.md](faq.md) | Straight answers to the questions beginners actually ask |
+| [troubleshooting.md](troubleshooting.md) | Symptom → first move debugging table |
