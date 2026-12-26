@@ -7,6 +7,7 @@ I started this repo because most of what I found online was either a sales page 
 If you are just starting out, begin with the [learning roadmap](preparation/roadmap.md) and the [official documentation index](official-documentation/README.md). Everything else builds on those two.
 
 **Repository:** https://github.com/aryanbarde80/C_JSD_2610_SAP-Joule-Studio
+**Guide website:** [https://cjguide-hgrhfona.manus.space](https://cjguide-hgrhfona.manus.space) — exam format, roadmap, checklist and both projects, in one page.
 **Certification:** SAP Certified – Joule Studio Developer (C_JSD_2610) · Passed · 26 Dec 2026 · Valid to 27 Dec 2027
 **Verify it:** [Credly badge](https://www.credly.com/badges/86397794-aa60-40c7-8be7-95c8bcc957f7/linked_in_profile)
 
