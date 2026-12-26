@@ -1,0 +1,14 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets — never commit tokens or keys
+.env
+*.token
+*credentials*
+
+# Temporary files
+*.tmp
+~$*

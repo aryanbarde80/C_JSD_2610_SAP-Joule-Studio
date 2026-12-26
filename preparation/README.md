@@ -1,0 +1,10 @@
+# Preparation
+
+How I prepared for C_JSD_2610, and the trackers I used. Nothing here contains exam questions or copied course content — only my own plan and notes.
+
+| File | Use it for |
+|---|---|
+| [roadmap.md](roadmap.md) | The order I recommend learning things in |
+| [study-checklist.md](study-checklist.md) | Tick-off list per topic before you sit the exam |
+| [practice-tracker.md](practice-tracker.md) | Log of hands-on practice and test results |
+| [revision-template.md](revision-template.md) | One-page revision sheet per topic |
