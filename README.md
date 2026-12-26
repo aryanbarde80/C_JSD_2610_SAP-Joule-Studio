@@ -12,6 +12,8 @@ If you are just starting out, begin with the [learning roadmap](preparation/road
 
 ![Status](https://img.shields.io/badge/status-passed-brightgreen) ![Exam](https://img.shields.io/badge/exam-C_JSD_2610-blue) ![License](https://img.shields.io/badge/license-not%20set%20yet-lightgrey)
 
+<p align="center"><img src="assets/certification/sap-certified-joule-studio-developer.png" alt="SAP Certified – Joule Studio Developer badge" width="260"></p>
+
 ## Certification at a glance
 
 | | |

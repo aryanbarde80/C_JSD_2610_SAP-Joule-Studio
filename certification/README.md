@@ -17,15 +17,14 @@ Verify it directly on Credly — that is the authoritative record, not this page
 
 ## Badge
 
-![C_JSD_2610 badge placeholder](badge-placeholder.svg)
+![SAP Certified – Joule Studio Developer badge](../assets/certification/sap-certified-joule-studio-developer.png)
 
-> Placeholder only. My real badge image will replace this file once I upload it. I did not generate a fake badge.
+That is my actual SAP badge. Files in this repo:
 
-When the real files are uploaded they will live in `../assets/certification/`:
+- [`../assets/certification/sap-certified-joule-studio-developer.png`](../assets/certification/sap-certified-joule-studio-developer.png) — badge image
+- [`../assets/certification/SAPCertification20261226-21-wyy88t.pdf`](../assets/certification/SAPCertification20261226-21-wyy88t.pdf) — my SAP certificate (issued 26 Dec 2026, expires 27 Dec 2027)
 
-- `certificate.pdf` — my SAP certificate (to upload)
-- `badge.png` — Credly badge image (to upload)
-- `badge.svg` — badge vector, if I export one (to upload)
+The certificate states that this exam validates the fundamental and core knowledge required of the Joule Studio Developer profile, including an overall understanding and in-depth technical skills to participate as a member of a project team in a mentored role.
 
 ## Skills this certification covers
 
