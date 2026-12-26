@@ -12,7 +12,9 @@ If you are just starting out, begin with the [learning roadmap](preparation/road
 
 ![Status](https://img.shields.io/badge/status-passed-brightgreen) ![Exam](https://img.shields.io/badge/exam-C_JSD_2610-blue) ![License](https://img.shields.io/badge/license-not%20set%20yet-lightgrey)
 
-<p align="center"><img src="assets/certification/sap-certified-joule-studio-developer.png" alt="SAP Certified – Joule Studio Developer badge" width="260"></p>
+<p align="center"><a href="https://www.credly.com/badges/86397794-aa60-40c7-8be7-95c8bcc957f7/linked_in_profile"><img src="assets/certification/sap-certified-joule-studio-developer.png" alt="SAP Certified – Joule Studio Developer badge — verify on Credly" width="260"></a></p>
+
+<p align="center"><strong>Verify this certification on Credly:</strong> <a href="https://www.credly.com/badges/86397794-aa60-40c7-8be7-95c8bcc957f7/linked_in_profile">https://www.credly.com/badges/86397794-aa60-40c7-8be7-95c8bcc957f7/linked_in_profile</a></p>
 
 ## Certification at a glance
 
